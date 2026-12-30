@@ -1,0 +1,74 @@
+{
+  "company": "Acme Cloud Solutions Inc.",
+  "document_id": "OPS-CAT-2026-01",
+  "department": "Sales & Operations",
+  "effective_date": "2026-01-15",
+  "currency": "USD",
+  "plans": [
+    {
+      "tier": "Starter",
+      "annual_price_per_seat": 180,
+      "minimum_seats": 10,
+      "max_indexed_documents": 500,
+      "max_queries_per_month": 5000,
+      "uptime_sla": "99.5%",
+      "support_response_sla": "Next business day (email only)",
+      "features": [
+        "Hybrid Vector + BM25 Search",
+        "Inline Citations",
+        "CSV/PDF/DOCX Upload",
+        "Basic Analytics"
+      ]
+    },
+    {
+      "tier": "Business",
+      "annual_price_per_seat": 360,
+      "minimum_seats": 25,
+      "max_indexed_documents": 10000,
+      "max_queries_per_month": 50000,
+      "uptime_sla": "99.9%",
+      "support_response_sla": "4 business hours (email + Slack Connect)",
+      "features": [
+        "Everything in Starter",
+        "SAML 2.0 SSO",
+        "Role-Based Access Control (RBAC)",
+        "Automated Weekly RAG Eval",
+        "Department Filtering"
+      ]
+    },
+    {
+      "tier": "Enterprise",
+      "annual_price_per_seat": 600,
+      "minimum_seats": 100,
+      "max_indexed_documents": "Unlimited",
+      "max_queries_per_month": "Unlimited",
+      "uptime_sla": "99.95%",
+      "support_response_sla": "15 minutes for SEV-1 (24/7 dedicated TAM)",
+      "features": [
+        "Everything in Business",
+        "SCIM Provisioning",
+        "Customer-Managed Encryption Keys (CMEK)",
+        "SOC 2 Type II Audit Exports",
+        "Private VPC / On-Prem Deployment",
+        "Zero Data Retention LLM Mode"
+      ]
+    }
+  ],
+  "compliance_certifications": [
+    "SOC 2 Type II",
+    "ISO 27001",
+    "GDPR Ready",
+    "HIPAA BAA (Enterprise Add-on)"
+  ],
+  "add_ons": {
+    "dedicated_vpc_hosting_annual": 24000,
+    "extra_10k_documents_annual": 3600,
+    "custom_connector_engineering": 12000
+  },
+  "renewal_policy": {
+    "standard_annual_uplift_cap_percent": 5,
+    "notice_period_days": 30,
+    "multi_year_discount_2yr_percent": 8,
+    "multi_year_discount_3yr_percent": 15
+  }
+}

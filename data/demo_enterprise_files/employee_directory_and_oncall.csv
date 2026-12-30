@@ -1,0 +1,19 @@
+employee_id,name,role,department,office_location,email,oncall_tier,manager
+EMP-1001,Ananya Rao,VP of Engineering,Engineering,Bengaluru,ananya.rao@acme-enterprise.internal,Escalation,CEO
+EMP-1002,David Chen,Principal SRE,Engineering,San Francisco,david.chen@acme-enterprise.internal,Primary SEV-1,Ananya Rao
+EMP-1003,Priya Nair,Staff ML Engineer,Engineering,Bengaluru,priya.nair@acme-enterprise.internal,Secondary SEV-1,Ananya Rao
+EMP-1004,Marcus Miller,Chief Information Security Officer,IT & Security,New York,marcus.miller@acme-enterprise.internal,Security Escalation,CEO
+EMP-1005,Sofia Martinez,Senior Security Analyst,IT & Security,Austin,sofia.martinez@acme-enterprise.internal,Primary SOC,Marcus Miller
+EMP-1006,Karthik Iyer,IT Systems Lead,IT & Security,Hyderabad,karthik.iyer@acme-enterprise.internal,IT Helpdesk,Marcus Miller
+EMP-1007,Elena Petrova,Head of People Operations,Human Resources,London,elena.petrova@acme-enterprise.internal,None,COO
+EMP-1008,Rohan Kulkarni,HR Benefits Specialist,Human Resources,Bengaluru,rohan.kulkarni@acme-enterprise.internal,None,Elena Petrova
+EMP-1009,Hannah Brooks,VP of Finance,Finance & Legal,New York,hannah.brooks@acme-enterprise.internal,None,CFO
+EMP-1010,Vikram Desai,Senior Procurement Manager,Finance & Legal,Mumbai,vikram.desai@acme-enterprise.internal,None,Hannah Brooks
+EMP-1011,Claire Dupont,General Counsel,Finance & Legal,London,claire.dupont@acme-enterprise.internal,Legal Escalation,CEO
+EMP-1012,Liam OConnor,Chief Product Officer,Product,Dublin,liam.oconnor@acme-enterprise.internal,None,CEO
+EMP-1013,Meera Krishnan,Group Product Manager - AI,Product,Bengaluru,meera.krishnan@acme-enterprise.internal,None,Liam OConnor
+EMP-1014,Noah Takahashi,Enterprise Account Executive,Sales & Operations,Tokyo,noah.takahashi@acme-enterprise.internal,None,CRO
+EMP-1015,Aisha Khan,Customer Success Director,Sales & Operations,Singapore,aisha.khan@acme-enterprise.internal,Customer Escalation,CRO
+EMP-1016,Daniel Park,Deal Desk Lead,Sales & Operations,San Francisco,daniel.park@acme-enterprise.internal,None,CRO
+EMP-1017,Sneha Reddy,Backend Platform Lead,Engineering,Hyderabad,sneha.reddy@acme-enterprise.internal,Primary API,Ananya Rao
+EMP-1018,Lucas Weber,Solutions Architect,Sales & Operations,Berlin,lucas.weber@acme-enterprise.internal,Pre-Sales,Aisha Khan

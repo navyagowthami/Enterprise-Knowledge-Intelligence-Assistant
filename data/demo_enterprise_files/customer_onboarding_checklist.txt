@@ -1,0 +1,29 @@
+ENTERPRISE CUSTOMER ONBOARDING CHECKLIST AND IMPLEMENTATION TIMELINE
+Document ID: OPS-ONB-2026-08
+Company: Acme Cloud Solutions Inc.
+Department: Sales & Operations
+Owner: Customer Success Director (aisha.khan@acme-enterprise.internal)
+
+WEEK 1: KICKOFF AND SECURITY ALIGNMENT
+- Assign dedicated Technical Account Manager (TAM) and Solutions Architect within 24 hours of signed Order Form.
+- Host 60-minute Executive Kickoff covering target KPIs, timeline, and department sponsors.
+- Provision dedicated tenant workspace and configure SAML 2.0 SSO with customer Okta or Azure AD (Entra ID).
+- Confirm data classification requirements, retention window, and zero-training LLM policy.
+
+WEEK 2: KNOWLEDGE INGESTION AND TAXONOMY
+- Collect initial seed corpus (minimum 25-50 authoritative policies, SOPs, and runbooks).
+- Standardize department tags (Human Resources, IT & Security, Engineering, Finance & Legal, Product, Sales & Operations).
+- Run SHA-256 deduplication audit to identify stale or duplicate document versions before launch.
+- Verify chunk quality and section headers using the Document Explorer and Chunk Inspector tools.
+
+WEEK 3: EVALUATION, UAT, AND RETRIEVAL TUNING
+- Create a 20-question golden evaluation benchmark covering top employee support tickets.
+- Run automated evaluation measuring Recall@5 (target >= 90%), MRR (target >= 0.78), and Grounding Rate (>= 95%).
+- Tune Vector vs BM25 RRF weights and chunk overlap based on missed citations.
+- Conduct User Acceptance Testing (UAT) with 10-15 pilot champions across HR, IT, and Engineering.
+
+WEEK 4: GENERAL ROLLOUT AND GOVERNANCE
+- Publish employee quick-start guide and Slack shortcut integration announcement.
+- Deliver 45-minute admin enablement workshop covering Analytics dashboard, feedback review, and re-indexing.
+- Schedule bi-weekly check-ins for the first 90 days and establish quarterly policy freshness reviews.
+- Graduation Criteria: >= 55% weekly active pilot adoption, CSAT >= 4.5/5.0, and zero P0 security findings.

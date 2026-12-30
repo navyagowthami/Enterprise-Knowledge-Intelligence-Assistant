@@ -1,0 +1,9 @@
+[project]
+name = "enterprise-knowledge-rag"
+version = "1.0.0"
+description = "Fully local Enterprise Knowledge Intelligence Assistant using Hybrid RAG (Vector + BM25 + RRF)"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

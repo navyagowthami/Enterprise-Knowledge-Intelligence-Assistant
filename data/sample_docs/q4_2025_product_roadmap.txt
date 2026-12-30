@@ -1,0 +1,43 @@
+Q4 2025 PRODUCT ROADMAP AND STRATEGIC OKRs
+Document ID: PRD-STR-2025-Q4
+Department: Product
+Executive Sponsor: Chief Product Officer (CPO)
+Status: Approved for Execution
+
+TOP THREE PRODUCT PILLARS FOR Q4 2025
+
+1. Enterprise Knowledge Copilot (GA Release)
+   - Deliver hybrid vector + BM25 search with inline verifiable citations across PDF, DOCX, Markdown, and Confluence connectors.
+   - Launch role-based document access controls (RBAC) so employees only retrieve knowledge they are authorized to view.
+   - Ship low-latency streaming answers with automated grounding verification and confidence badges.
+   - Milestone: Private beta October 15; General Availability November 20, 2025.
+
+2. Enterprise SSO, Governance, and Audit Readiness
+   - Complete SAML 2.0 and SCIM automated user provisioning for Okta, Azure AD (Entra ID), and Google Workspace.
+   - Provide immutable audit logs tracking document uploads, query history, source citations, and feedback ratings.
+   - Add customer-managed encryption key (CMEK) support for regulated finance and healthcare accounts.
+   - Milestone: Engineering freeze October 31; SOC 2 Type II evidence bundle ready December 10, 2025.
+
+3. Executive Usage Analytics and Quality Intelligence
+   - Build a unified Analytics dashboard tracking query deflection rate, unanswered knowledge gaps, top cited policies, and latency percentiles.
+   - Launch automated weekly RAG evaluation pipelines reporting Recall@K, MRR, and faithfulness drift alerts.
+   - Introduce one-click feedback review queues allowing department owners to flag outdated policies.
+   - Milestone: Beta December 1; full rollout December 18, 2025.
+
+Q4 2025 COMPANY OKRs
+
+Objective 1: Drive enterprise expansion and retention through trusted AI workflows.
+- KR1: Achieve 125% enterprise net revenue retention (NRR) for Q4 2025.
+- KR2: Reach 65% weekly active usage among licensed seats in enterprise accounts.
+- KR3: Maintain customer satisfaction score (CSAT) >= 4.6 out of 5.0 on cited answers.
+
+Objective 2: Deliver world-class retrieval accuracy and platform reliability.
+- KR1: Sustain Recall@5 >= 92% and MRR >= 0.80 across the golden enterprise benchmark suite.
+- KR2: Keep median end-to-end query latency below 800 ms (p95 below 2.0 seconds).
+- KR3: Achieve zero P0 security regressions and 99.95% core API availability.
+
+RISKS AND MITIGATIONS
+- Risk: Stale or duplicated HR/IT documents causing conflicting answers.
+  Mitigation: SHA-256 deduplication at ingestion plus automated 90-day policy review reminders.
+- Risk: Elevated cloud LLM inference costs during peak adoption.
+  Mitigation: Enable semantic caching and support local Ollama models for internal low-sensitivity queries.
